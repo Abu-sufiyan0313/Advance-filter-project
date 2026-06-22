@@ -1,0 +1,27 @@
+.Category {
+    display: flex;
+    align-items: start;
+    /* align-items: center; */
+    flex-direction: column;
+
+}
+
+.sidebar-label-containt {
+    display: flex;
+    margin: 0.5rem;
+}
+
+.sidebar-label-container {
+    display: flex;
+    margin: 0.5rem;
+    /* padding-left: 10px; */
+
+}
+
+.sidebar-label-container input {
+    width: fit-content;
+}
+
+input[type="radio"] {
+    transform: scale(1.5);
+}

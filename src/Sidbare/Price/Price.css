@@ -1,0 +1,29 @@
+.Price {
+    display: flex;
+    align-items: start;
+    flex-direction: column;
+
+}
+
+.sidebar-label-container {
+    display: flex;
+    margin: 0.5rem;
+}
+
+.sidebar-label-container input {
+    width: fit-content;
+
+}
+
+input[type="radio"] {
+    transform: scale(1.5);
+    /* appearance: none;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%; */
+    background-color: #ccc;
+}
+
+input[type="radio"]:hover {
+    background-color: #cccccca4;
+}
